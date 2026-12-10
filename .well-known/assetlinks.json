@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.decisioninbox",
+      "sha256_cert_fingerprints": [
+        "02:91:DF:04:27:FC:6B:8B:17:D9:5D:E0:6D:A3:5F:E6:6B:75:9E:50:F3:A9:DD:8C:EE:87:CF:49:B5:D2:23:5B"
+      ]
+    }
+  }
+]
